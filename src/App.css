@@ -1,0 +1,18 @@
+.App {
+  text-align: center;
+}
+
+.LoginForm {
+  display: inline-block;
+  text-align: right;
+  margin-top: 20px;
+}
+
+#btn-login {
+  margin-right: 5px;
+}
+
+#usr-input,
+#pwd-input {
+  margin: 5px
+}
