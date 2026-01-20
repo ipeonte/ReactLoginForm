@@ -36,7 +36,7 @@ Start the local development server to view the app in your browser:
 npm run dev
 ```
 
-## Testing the Application
+## 🧪 Testing the Application
 
 Start the local development server to view the app in your browser:
 ```bash
